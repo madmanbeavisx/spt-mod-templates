@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "8DCPkC1pFGo=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\MadManBeavis\\source\\SPT-Mod-Templates\\SPT-Server-Template\\ServerMod.Template\\src\\__MOD_NAME__.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1011",
+      "level": "Error",
+      "message": "The following PackageVersion items cannot specify a floating version: SPTarkov.Server.Core, SPTarkov.Common, SPTarkov.DI, SPTarkov.Reflection. For more information on how to enable this functionality for projects using Central Package Management, visit https://aka.ms/nu1011",
+      "projectPath": "C:\\Users\\MadManBeavis\\source\\SPT-Mod-Templates\\SPT-Server-Template\\ServerMod.Template\\src\\__MOD_NAME__.csproj",
+      "filePath": "C:\\Users\\MadManBeavis\\source\\SPT-Mod-Templates\\SPT-Server-Template\\ServerMod.Template\\src\\__MOD_NAME__.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

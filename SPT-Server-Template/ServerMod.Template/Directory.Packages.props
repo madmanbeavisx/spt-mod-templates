@@ -1,0 +1,16 @@
+<Project>
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+
+  <!-- latest non-prerelease 4.x line -->
+  <ItemGroup>
+    <PackageVersion Include="SPTarkov.Server.Core" Version="4.0.*" />
+    <PackageVersion Include="SPTarkov.Common"      Version="4.0.*" />
+    <PackageVersion Include="SPTarkov.DI"          Version="4.0.*" />
+    <PackageVersion Include="SPTarkov.Reflection"  Version="4.0.*" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting"              Version="9.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration.Json"   Version="9.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.Logging.Console"      Version="9.0.0" />
+  </ItemGroup>
+</Project>

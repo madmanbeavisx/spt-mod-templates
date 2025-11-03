@@ -1,0 +1,8 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Run SPT Server" type="DotNetExe" factoryName=".NET Executable">
+    <option name="EXE_PATH" value="__SPT_ROOT__\SPT.Server.exe" />
+    <option name="PROGRAM_PARAMETERS" value="" />
+    <option name="WORKING_DIRECTORY" value="__SPT_ROOT__" />
+    <method v="2" />
+  </configuration>
+</component>

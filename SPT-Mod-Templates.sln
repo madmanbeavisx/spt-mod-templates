@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "SPT-Server-Template", "SPT-Server-Template", "{D3A92F31-FDE8-CE5E-2F33-5E6E593EF34B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ServerMod.Template", "ServerMod.Template", "{6629B974-010D-8B20-8346-6FBA26EADB74}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "__MOD_NAME__", "SPT-Server-Template\ServerMod.Template\src\__MOD_NAME__.csproj", "{753B7129-05B3-26AF-6D96-2C50C284E147}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{753B7129-05B3-26AF-6D96-2C50C284E147}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{753B7129-05B3-26AF-6D96-2C50C284E147}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{753B7129-05B3-26AF-6D96-2C50C284E147}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{753B7129-05B3-26AF-6D96-2C50C284E147}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6629B974-010D-8B20-8346-6FBA26EADB74} = {D3A92F31-FDE8-CE5E-2F33-5E6E593EF34B}
+		{753B7129-05B3-26AF-6D96-2C50C284E147} = {6629B974-010D-8B20-8346-6FBA26EADB74}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0F17BF76-341A-4310-8318-FAFE947DF9CE}
+	EndGlobalSection
+EndGlobal

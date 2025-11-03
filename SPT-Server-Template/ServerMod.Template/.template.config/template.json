@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "You",
+  "classifications": ["SPT Server", "SPT", "Mod", "Server Mod"],
+  "identity": "SPT.ServerMod.Template",
+  "name": "SPT Server 4.0 Mod Template",
+  "shortName": "spt-servermod",
+  "sourceName": "ServerMod.Template",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  },
+  "preferNameDirectory": true,
+  "symbols": {
+    "ModName": {
+      "type": "parameter",
+      "datatype": "text",
+      "replaces": "__MOD_NAME__",
+      "description": "Project/assembly/namespace name",
+      "defaultValue": "MyServerMod"
+    },
+    "SptRoot": {
+      "type": "parameter",
+      "datatype": "text",
+      "replaces": "__SPT_ROOT__",
+      "description": "SPT server root directory",
+      "defaultValue": "C:\\\\Games\\\\SPTarkov.Server"
+    },
+    "Author": {
+      "type": "parameter",
+      "datatype": "text",
+      "replaces": "__AUTHOR__",
+      "description": "Author name (used in ModGuid and metadata)",
+      "defaultValue": "YourName"
+    }
+  }
+}

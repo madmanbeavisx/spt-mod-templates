@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <!-- SPT server-only packages -->
+  <ItemGroup>
+    <PackageReference Include="SPTarkov.Server.Core" />
+    <PackageReference Include="SPTarkov.Common" />
+    <PackageReference Include="SPTarkov.DI" />
+    <PackageReference Include="SPTarkov.Reflection" />
+  </ItemGroup>
+
+  <!-- Hosting/logging -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Console" />
+  </ItemGroup>
+  <Import Project="$(MSBuildProjectFullPath).user" Condition="Exists('$(MSBuildProjectFullPath).user')" />
+  
+  <Target Name="CopyToSPT" AfterTargets="Build" Condition="'$(SPTPath)' != ''">
+    <PropertyGroup>
+      <ModsDirectoryPath>$(SPTPath)\user\mods\$(MSBuildProjectName)</ModsDirectoryPath>
+    </PropertyGroup>
+    <Message Importance="high" Text="Copying DLL to $(ModsDirectoryPath)" />
+    <MakeDir Directories="$(ModsDirectoryPath)" Condition="!Exists('$(ModsDirectoryPath)')" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModsDirectoryPath)" />
+    <Copy SourceFiles="$(TargetDir)$(TargetName).pdb" DestinationFolder="$(ModsDirectoryPath)" 
+      Condition="Exists('$(TargetDir)$(TargetName).pdb')" />
+    <Message Importance="high" Text="Files copied successfully" />
+  </Target>
+</Project>
+
+
+
+
+
+

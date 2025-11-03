@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Run SPT Server": {
+      "commandName": "Executable",
+      "executablePath": "__SPT_ROOT__\\SPT.Server.exe",
+      "workingDirectory": "__SPT_ROOT__"
+    }
+  }
+}
